@@ -1,0 +1,163 @@
+{
+    "metadata": {
+        "project_name": "Smart Student Attendance Forecasting System",
+        "college": "Dr. D. Y. Patil Arts, Commerce & Science College, Pimpri",
+        "department": "Department of Computer Science",
+        "program": "M.Sc. (Data Science) Sem-III",
+        "academic_year": "2026-27",
+        "roll_no": 5,
+        "subject": "Predictive Analysis Theory"
+    },
+    "descriptive_statistics": {
+        "Count": 240,
+        "Mean": 84.01,
+        "Std_Dev": 7.51,
+        "Median": 83.33,
+        "Min": 56.67,
+        "Max": 98.33,
+        "IQR": 8.33,
+        "Skewness": -0.4,
+        "Kurtosis": 0.77
+    },
+    "stationarity_test": {
+        "ADF_Statistic": -3.1676,
+        "p_value": 0.0219,
+        "Used_Lags": 11,
+        "Observations": 228,
+        "Critical_Values": {
+            "1%": -3.4594,
+            "5%": -2.8743,
+            "10%": -2.5736
+        },
+        "Is_Stationary": true
+    },
+    "evaluation_metrics": {
+        "Seasonal Naive": {
+            "MAE": 6.342,
+            "RMSE": 8.601,
+            "MAPE": 7.34,
+            "R2": -0.05
+        },
+        "Holt-Winters": {
+            "MAE": 7.82,
+            "RMSE": 9.078,
+            "MAPE": 9.05,
+            "R2": -0.169
+        },
+        "SARIMA": {
+            "MAE": 7.749,
+            "RMSE": 8.967,
+            "MAPE": 9.03,
+            "R2": -0.141
+        },
+        "Random Forest": {
+            "MAE": 2.915,
+            "RMSE": 3.694,
+            "MAPE": 3.45,
+            "R2": 0.806
+        }
+    },
+    "best_model": "SARIMA(1,0,1)(1,1,1)[6]",
+    "sample_future_forecast": [
+        {
+            "Date": "2026-05-07",
+            "DayOfWeek": "Thursday",
+            "Forecasted_Attendance_Pct": 89.89,
+            "Lower_CI_95": 78.41,
+            "Upper_CI_95": 100.0,
+            "Expected_Present_Students": 54,
+            "Expected_Absentees": 6,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-08",
+            "DayOfWeek": "Friday",
+            "Forecasted_Attendance_Pct": 82.23,
+            "Lower_CI_95": 70.11,
+            "Upper_CI_95": 94.35,
+            "Expected_Present_Students": 49,
+            "Expected_Absentees": 11,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-09",
+            "DayOfWeek": "Saturday",
+            "Forecasted_Attendance_Pct": 81.24,
+            "Lower_CI_95": 68.78,
+            "Upper_CI_95": 93.7,
+            "Expected_Present_Students": 49,
+            "Expected_Absentees": 11,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-11",
+            "DayOfWeek": "Monday",
+            "Forecasted_Attendance_Pct": 85.37,
+            "Lower_CI_95": 72.72,
+            "Upper_CI_95": 98.02,
+            "Expected_Present_Students": 51,
+            "Expected_Absentees": 9,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-12",
+            "DayOfWeek": "Tuesday",
+            "Forecasted_Attendance_Pct": 91.93,
+            "Lower_CI_95": 79.18,
+            "Upper_CI_95": 100.0,
+            "Expected_Present_Students": 55,
+            "Expected_Absentees": 5,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-13",
+            "DayOfWeek": "Wednesday",
+            "Forecasted_Attendance_Pct": 91.76,
+            "Lower_CI_95": 78.96,
+            "Upper_CI_95": 100.0,
+            "Expected_Present_Students": 55,
+            "Expected_Absentees": 5,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-14",
+            "DayOfWeek": "Thursday",
+            "Forecasted_Attendance_Pct": 92.25,
+            "Lower_CI_95": 78.45,
+            "Upper_CI_95": 100.0,
+            "Expected_Present_Students": 55,
+            "Expected_Absentees": 5,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-15",
+            "DayOfWeek": "Friday",
+            "Forecasted_Attendance_Pct": 82.92,
+            "Lower_CI_95": 68.96,
+            "Upper_CI_95": 96.88,
+            "Expected_Present_Students": 50,
+            "Expected_Absentees": 10,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-16",
+            "DayOfWeek": "Saturday",
+            "Forecasted_Attendance_Pct": 81.37,
+            "Lower_CI_95": 67.32,
+            "Upper_CI_95": 95.42,
+            "Expected_Present_Students": 49,
+            "Expected_Absentees": 11,
+            "Attendance_Alert": "NORMAL"
+        },
+        {
+            "Date": "2026-05-18",
+            "DayOfWeek": "Monday",
+            "Forecasted_Attendance_Pct": 85.23,
+            "Lower_CI_95": 71.13,
+            "Upper_CI_95": 99.33,
+            "Expected_Present_Students": 51,
+            "Expected_Absentees": 9,
+            "Attendance_Alert": "NORMAL"
+        }
+    ]
+}
